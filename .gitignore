@@ -1,6 +1,25 @@
+# Python
 __pycache__/
 *.pyc
-.venv/
+
+# Virtual Environment
 venv/
+.venv/
+
+# Environment Variables
 .env
+
+# Jupyter Notebook
 .ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# Project Files
+structure.txt
